@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=CubbitSync
+GenericName=File Sync
+Comment=Automatic file sync with Cubbit / rclone storage
+Exec=/usr/bin/cubbit-sync
+Icon=cubbit-sync
+Terminal=false
+Categories=Network;FileTransfer;Utility;
+Keywords=sync;cloud;cubbit;rclone;backup;
+StartupNotify=false
