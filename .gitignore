@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Secrets and credentials
+.env
+*.env.*
+.tokens.json
+*_token*
+*secret*
+credentials.json
+rclone.conf
+
+# Runtime / process files
+*.log
+*.pid
+*.pid.lock
+sync.lock
+
+# Databases and user data
+db/
+*.db
+*.sqlite
+*.sqlite3
+state.db*
+
+# Uploaded / generated files
+uploads/
+dist/
+build/
+
+# Editor and tool config
+.claude/
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+
+# CubbitSync working files
+cubbitsync-plan-*.txt
